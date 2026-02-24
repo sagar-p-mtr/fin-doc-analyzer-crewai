@@ -124,8 +124,8 @@ docs = loader.load()
 
 1. **Clone the repository**
 ```bash
-git clone <your-repo-url>
-cd financial-document-analyzer
+git clone https://github.com/sagar-p-mtr/fin-doc-analyzer-crewai.git
+cd fin-doc-analyzer-crewai
 ```
 
 2. **Create virtual environment**
